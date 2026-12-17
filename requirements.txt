@@ -1,0 +1,8 @@
+# Core runner + verify/read paths: stdlib only, nothing required.
+# Rail adapters pull their chain SDKs lazily, only for fund/pay steps:
+#
+#   XRPL adapter:    pip install xrpl "x402[xrpl]"
+#   Cardano adapter: pip install pycardano httpx "x402[cardano]"
+#
+# (Package names follow the SDKs used by the original live proofs;
+# pin versions you have tested before running a real proof.)

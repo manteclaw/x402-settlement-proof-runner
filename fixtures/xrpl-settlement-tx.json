@@ -1,0 +1,1 @@
+{"ledger_index":100000000,"meta":{"TransactionResult":"tesSUCCESS","delivered_amount":"2000"},"tx":{"Account":"rBuyerPlaceholder1111111111111111111111","Amount":"2000","Destination":"rMerchantPlaceholder11111111111111111","Fee":"12","TransactionType":"Payment"},"validated":true}
